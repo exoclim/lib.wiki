@@ -1,0 +1,1 @@
+These pages describe the use and development of LFRic for (exo-)planetary atmospheres.

@@ -1,6 +1,6 @@
 | Suite | Description | Cycling | Platforms | LFRic Apps version |
 |-------|-------------|---------|-----------|--------------------|
-| u-dr662 | BiP CRM / LES suite | Calendar | Meto EX1 | 2.2 |
+| u-dr662 | BiP CRM / LES | Calendar | Meto EX1 | 2.2 |
 | u-dr627 | THAI cases | Calendar | Monsoon | 2.2 |
 | u-dr647 | CAMEMBERT Case 3 | Calendar | Monsoon | 2.1 |
 | u-dr650 | CAMEMBERT Case 3 | 'Idealised' (WIP) | Monsoon | 2.1 |

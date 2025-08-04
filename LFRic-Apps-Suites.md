@@ -1,4 +1,4 @@
-| Suite | Description | Cycling | Platforms | LFRic Apps version |
+| Suite | Base setup | Cycling | Platforms | LFRic Apps version |
 |-------|-------------|---------|-----------|--------------------|
 | u-dr662 | BiP CRM / LES | Calendar | MetoEX1 | 2.2 |
 | u-dr627 | THAI cases | Calendar | Monsoon, MetoEX1 | 2.2 |

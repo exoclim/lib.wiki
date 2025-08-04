@@ -1,9 +1,9 @@
 | Suite | Base setup | Cycling | Platforms | LFRic Apps version |
 |-------|-------------|---------|-----------|--------------------|
-| u-dr662 | BiP CRM / LES | Calendar | MetoEX1 | 2.2 |
-| u-dr627 | THAI cases | Calendar | Monsoon, MetoEX1 | 2.2 |
-| u-dr647 | CAMEMBERT Case 3 | Calendar | Monsoon, MetoEX1 | 2.2 |
-| u-dr650 | CAMEMBERT Case 3 | 'Idealised' (WIP) | Monsoon | 2.1 |
-| u-dr724 | NWP GA9 C12 | None | Monsoon, DIaL3, epic.astro.ex.ac.uk | 2.1 |
-| u-dr731 | GA9 aquaplanet C48L38 | Calendar | Monsoon, MetoEX1 | 2.2 |
-| u-dr817 | CAMEMBERT Case 2 | Calendar | Monsoon, MetoEX1 | 2.2 |
+| [u-dr662](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/6/6/2/trunk) | BiP CRM / LES | Calendar | MetoEX1 | 2.2 |
+| [u-dr627](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/6/2/7/trunk) | THAI cases | Calendar | Monsoon, MetoEX1 | 2.2 |
+| [u-dr647](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/6/4/7/trunk) | CAMEMBERT Case 3 | Calendar | Monsoon, MetoEX1 | 2.2 |
+| [u-dr650](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/6/5/0/trunk) | CAMEMBERT Case 3 | 'Idealised' (WIP) | Monsoon | 2.1 |
+| [u-dr724](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/7/2/4/trunk) | NWP GA9 C12 | None | Monsoon, DIaL3, epic.astro.ex.ac.uk | 2.1 |
+| [u-dr731](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/7/3/1/trunk) | GA9 aquaplanet C48L38 | Calendar | Monsoon, MetoEX1 | 2.2 |
+| [u-dr817](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/8/1/7/trunk) | CAMEMBERT Case 2 | Calendar | Monsoon, MetoEX1 | 2.2 |

@@ -7,3 +7,4 @@
 | [u-dr724](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/7/2/4/trunk) | NWP GA9 C12 | None | Monsoon, DIaL3, epic.astro.ex.ac.uk | 2.1 |
 | [u-dr731](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/7/3/1/trunk) | Aquaplanet Earth | Calendar | Monsoon, MetoEX1 | 2.2 |
 | [u-dr817](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/8/1/7/trunk) | CAMEMBERT Case 2 | Calendar | Monsoon, MetoEX1 | 2.2 |
+| [u-dr831](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/8/3/1/trunk) | SAMOSA | Calendar | Monsoon, MetoEX1 | 2.2 |

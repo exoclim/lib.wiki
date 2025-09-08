@@ -23,7 +23,7 @@ The refined domain (the target face) diminishes in size proportional to the stre
 Setting up the mesh stretching in LFRic involves two steps: 1) defining the stretching factor and 2) rotating the mesh.
 
 ## Stretching factor
-The stretching factor $s$ should be defined in terms of the equatorial latitude $\phi$. The formulas for converting between them are as following:\
+The stretching factor $s$ varies between 0 (infinite stretching) and 1 (no stretching). In LFRic's input it is defined in terms of the equatorial latitude $\phi$ in degrees. The formulas for converting between $s$ and $\phi$ are as following:\
 $$s = \sqrt{\frac{1-sin\phi}{1+sin\phi}},$$\
 and\
 $$\phi = sin^{-1}\left(\frac{1-s^2}{1+s^2}\right).$$

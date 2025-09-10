@@ -13,6 +13,8 @@ rotation_target='north_pole'
 target_north_pole=30.0,0.0
 ```
 
+Standalone suite with a tidally locked aquaplanet configuration and stretching option: [u-ds591](https://code.metoffice.gov.uk/trac/roses-u/browser/d/s/5/9/1).
+
 
 This page covers the stretching of the mesh, which preserves the mesh topology, number of grid points and their connectivity.
 

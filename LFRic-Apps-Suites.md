@@ -13,4 +13,4 @@
 | [u-ds539](https://code.metoffice.gov.uk/trac/roses-u/browser/d/s/5/3/9/trunk) | HD 209456b with RT & BS1999 chemistry | C24, C48 | Calendar | Monsoon, MetoEX1 | 2.2 |
 | [u-ds591](https://code.metoffice.gov.uk/trac/roses-u/browser/d/s/5/9/1/trunk) | THAI + stretched mesh | C24, C48, C64, C96, C192, C384 | Calendar | Monsoon, MetoEX1 | 2.2 |
 | [u-ds795](https://code.metoffice.gov.uk/trac/roses-u/browser/d/s/7/9/5/trunk) | HD 209456b with RT & BS1999 chemistry | Single-column | Calendar | Monsoon, MetoEX1 | 2.2 |
-| [u-dt000](https://code.metoffice.gov.uk/trac/roses-u/browser/dt/0/0/0/trunk) | Ice Giants, temperature forcing | C24, C48 | Calendar | Monsoon, MetoEX1 | 2.2 |
+| [u-dt000](https://code.metoffice.gov.uk/trac/roses-u/browser/d/t/0/0/0/trunk) | Ice Giants, temperature forcing | C24, C48 | Calendar | Monsoon, MetoEX1 | 2.2 |

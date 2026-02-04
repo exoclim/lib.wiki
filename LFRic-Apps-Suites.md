@@ -1,7 +1,7 @@
 | Suite | Base setup | Mesh | Cycling | Platforms | LFRic Apps version |
 |-------|------------|------|---------|-----------|--------------------|
 | [u-dr662](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/6/6/2/trunk) | BiP CRM / LES | Bi-periodic cartesian | Calendar | Monsoon, MetoEX1 | 2.2 |
-| [u-dr627](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/6/2/7/trunk) | THAI | C24, C48 | Calendar | Monsoon, MetoEX1 | 2.2 |
+| [u-dr627](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/6/2/7/trunk) | THAI | C24, C48 | Calendar | Monsoon, MetoEX1 | **3.0** |
 | [u-dr647](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/6/4/7/trunk) | CAMEMBERT Case 3 | C24, C48 | Calendar | Monsoon, MetoEX1 | 2.2 |
 | [u-dr650](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/6/5/0/trunk) | CAMEMBERT Case 3 | C24, C48 | 'Idealised' (WIP) | Monsoon | 2.1 |
 | [u-dr724](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/7/2/4/trunk) | NWP GA9 C12 | C12 | None | Monsoon, DIaL3, epic.astro.ex.ac.uk | 2.1 |

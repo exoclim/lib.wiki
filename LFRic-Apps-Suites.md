@@ -16,4 +16,5 @@ LFRic Apps Suites for idealised simulations of Earth and other planets.
 | [u-ds795](https://code.metoffice.gov.uk/trac/roses-u/browser/d/s/7/9/5/trunk) | HD 209456b with RT & BS1999 chemistry | Single column | Calendar | Monsoon, MetoEX1 | **3.0** |
 | [u-dt000](https://code.metoffice.gov.uk/trac/roses-u/browser/d/t/0/0/0/trunk) | Ice Giants, temperature forcing | C24, C48 | Calendar | Monsoon, MetoEX1 | **3.0** |
 | [u-dw903](https://code.metoffice.gov.uk/trac/roses-u/browser/d/w/9/0/3/trunk) | Ice Giants with RT | Single column | Calendar | Monsoon, MetoEX1 | **3.0** |
+| [u-dv345](https://code.metoffice.gov.uk/trac/roses-u/browser/d/v/3/4/5/trunk) | BiP CRM / LES for H2 atmospheres | Bi-periodic cartesian | Calendar | Monsoon, MetoEX1 | 3.1 |
 | [u-dz791](https://code.metoffice.gov.uk/trac/roses-u/browser/d/z/7/9/1/trunk) | BiP CRM / LES for H2 atmospheres | Bi-periodic cartesian | Calendar | Monsoon, MetoEX1 | 3.1 |

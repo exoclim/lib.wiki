@@ -10,7 +10,7 @@ LFRic Apps Suites for idealised simulations of Earth and other planets.
 | [u-dr817](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/8/1/7/trunk) | CAMEMBERT Case 2 | C24, C48 | Calendar | Monsoon, MetoEX1 | **3.0** |
 | [u-dr831](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/8/3/1/trunk) | SAMOSA | C24, C48 | Calendar | Monsoon, MetoEX1 | **3.0** |
 | [u-dr931](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/9/3/1/trunk) | CAMEMBERT Case 1 | C24, C48 | Calendar | Monsoon, MetoEX1 | 2.2 |
-| [u-dr932](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/9/3/2/trunk) | Hot Jupiter Temperature Forcing | C24, C48 | Calendar | Monsoon, MetoEX1 | **3.1** |
+| [u-dr932](https://code.metoffice.gov.uk/trac/roses-u/browser/d/r/9/3/2/trunk) | Hot Jupiter Temperature Forcing | C24, C48 | Calendar | Monsoon, MetoEX1, Isambard3, DIaL3, epic.astro | **3.1** |
 | [u-ds539](https://code.metoffice.gov.uk/trac/roses-u/browser/d/s/5/3/9/trunk) | HD 209456b with RT & BS1999 chemistry | C24, C48 | Calendar | Monsoon, MetoEX1 | **3.1** |
 | [u-ds591](https://code.metoffice.gov.uk/trac/roses-u/browser/d/s/5/9/1/trunk) | THAI + stretched mesh | C24, C48, C64, C96, C192, C384 | Calendar | Monsoon, MetoEX1 | **3.1** |
 | [u-ds795](https://code.metoffice.gov.uk/trac/roses-u/browser/d/s/7/9/5/trunk) | HD 209456b with RT & BS1999 chemistry | Single column | Calendar | Monsoon, MetoEX1 | **3.0** |
